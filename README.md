@@ -9,6 +9,11 @@ runs without root privileges and listens on loopback. DHCP/TFTP and boot HTTP
 are configured and activated explicitly by a server administrator.
 
 **Who it's for:** Server administrators who provision machines over the network (PXE) from a Rocky Linux 9 or 10 server and want managed ISOs, kickstarts and BIOS/UEFI iPXE menus.
+![Dockyard dashboard](docs/images/dockyard-dashboard.png)
+
+![Dockyard kickstart files page](docs/images/dockyard-kickstarts.png)
+
+*Screenshots: Dockyard 1.0.0 running its authenticated development preview with sample kickstart files (no boot images, no real network).*
 
 ## Install
 
@@ -52,3 +57,5 @@ inferred from the original repository. Third-party components retain their own l
 ---
 
 **Part of the Cyber Chief toolkit** by Anderson Computer. Sibling projects: [Flagship](https://github.com/mike0615/flagship) · [Flagship Web](https://github.com/mike0615/flagship-web) · [Porthole](https://github.com/mike0615/porthole) · [Skiff](https://github.com/mike0615/skiff) · [Sonar](https://github.com/mike0615/sonar) · [Helm RDP](https://github.com/mike0615/helm-rdp) · [Pathfinder](https://github.com/mike0615/pathfinder) · [FleetOps](https://github.com/mike0615/fleet-ops) · [CommShack](https://github.com/mike0615/commshack).
+Dockyard is released under the MIT License (see `LICENSE`). Third-party
+components retain their own licenses; see `THIRD_PARTY_NOTICES.md`.
